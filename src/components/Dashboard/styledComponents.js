@@ -70,6 +70,7 @@ export const IconContainer = styled.button`
     display: flex;
     justify-content: center;
     align-items: center;
+    border: none;
     outline: none;
     cursor: pointer;
 `
