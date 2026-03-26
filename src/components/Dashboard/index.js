@@ -23,7 +23,6 @@ const Dashboard = () => {
             const response = await fetch(apiUrl)
 
             const userData = await response.json()
-            console.log(userData)
 
             setUsersList(userData)
         }
